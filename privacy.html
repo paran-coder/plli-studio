@@ -22,13 +22,14 @@
 <ul>
 <li><strong>채널 정보:</strong> 채널 ID, 이름, 핸들, 프로필 사진 주소. 어느 채널에 올릴지 고르는 데 씁니다.</li>
 <li><strong>올린 영상의 상태:</strong> 플리공방으로 올린 영상의 ID와 공개 범위, 처리 상태. 업로드 기록을 보여 주는 데 씁니다.</li>
+<li><strong>재생목록:</strong> 채널에 있는 재생목록의 ID, 이름, 공개 범위. 영상을 넣을 목록을 고르는 데 씁니다. 사용자가 유튜브 계정 관리 권한을 따로 허용하면, 올린 영상을 고른 재생목록에 넣는 데만 그 권한을 씁니다.</li>
 <li><strong>연결 정보:</strong> 다시 로그인하지 않고 채널에 올릴 수 있게 하는 구글 인증 토큰.</li>
 </ul>
 <p>구글 비밀번호는 받지 않습니다. 로그인은 구글 화면에서만 이루어집니다.</p>
 
 <h2>외부로 보내는 정보</h2>
 <h3>유튜브(Google)</h3>
-<p>사용자가 올리기를 누르면 고른 영상, 썸네일, 제목, 설명, 태그, 공개 범위를 유튜브로 보냅니다. 공개된 채널이나 영상을 분석할 때는 해당 유튜브 페이지와 썸네일에 접속합니다.</p>
+<p>사용자가 올리기를 누르면 고른 영상, 썸네일, 제목, 설명, 태그, 공개 범위, 고른 재생목록과 올리기 옵션을 유튜브로 보냅니다. 공개된 채널이나 영상을 분석할 때는 해당 유튜브 페이지와 썸네일에 접속합니다.</p>
 <h3>사용자가 연결한 AI 서비스</h3>
 <p>분석, 작사, 제목 쓰기, 그림 만들기를 할 때 사용자가 고른 AI 서비스(OpenAI ChatGPT, Anthropic Claude, Google Gemini)로 필요한 내용을 보냅니다. 사용자가 입력한 요청, 플레이리스트와 곡의 제목, 가사, 분석할 공개 채널과 영상의 정보(이름, 소개, 구독자 수, 제목, 태그, 조회수, 썸네일 등)가 들어갈 수 있습니다.</p>
 <p><strong>채널 연결로 받은 정보와 인증 토큰은 AI 서비스로 보내지 않습니다.</strong> 보낸 내용은 각 서비스의 약관과 개인정보처리방침에 따라 처리됩니다.</p>
@@ -66,7 +67,7 @@
 <p class="muted">Effective December 23, 2026</p>
 <p>플리공방 (Plli Studio) is a personal program that runs on the user's own computer. The developer operates no server for it and does not receive or collect user data. Data goes directly from the user's computer to the services listed below.</p>
 <h3>Google user data we access</h3>
-<p>The app uses YouTube API Services. With the user's consent it accesses the connected channel's ID, name, handle and picture, and the visibility and processing status of videos uploaded with this app. It also receives the Google authorization tokens needed to upload. It never receives the Google password.</p>
+<p>The app uses YouTube API Services. With the user's consent it accesses the connected channel's ID, name, handle and picture, the channel's playlists (ID, name and visibility), and the visibility and processing status of videos uploaded with this app. If the user separately grants permission to manage the YouTube account, the app uses it only to add uploaded videos to the playlist the user chose. It also receives the Google authorization tokens needed to upload. It never receives the Google password.</p>
 <h3>How it is used and shared</h3>
 <p>This data is used only to let the user choose a channel, upload the videos and thumbnails they select, and see their upload history. It is not sold, not used for advertising, and not shared with anyone. It is never sent to AI services.</p>
 <p>When the user asks for analysis, lyrics, titles or pictures, the app sends the user's request, playlist and song titles, lyrics, and information about public channels and videos (such as names, descriptions, subscriber counts, titles, tags, view counts and thumbnails) to the AI service the user has connected: OpenAI ChatGPT, Anthropic Claude or Google Gemini.</p>

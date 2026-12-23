@@ -42,18 +42,19 @@
 </section>
 <section class="wrap">
   <h2>유튜브 계정에서 요청하는 권한</h2>
-  <p class="second">채널을 연결할 때 구글 화면에서 직접 허용해야 하며, 두 가지만 요청합니다.</p>
+  <p class="second">채널을 연결할 때 구글 화면에서 직접 허용해야 하며, 기본으로 두 가지만 요청합니다. 재생목록 권한은 사용자가 따로 누를 때만 요청합니다.</p>
   <div class="table"><table>
     <thead><tr><th scope="col">권한</th><th scope="col">쓰는 곳</th></tr></thead>
     <tbody>
       <tr><th scope="row">동영상 올리기<br><span class="muted">youtube.upload</span></th><td>사용자가 올리기를 누른 영상과 썸네일을 고른 채널에 올립니다.</td></tr>
-      <tr><th scope="row">유튜브 계정 보기<br><span class="muted">youtube.readonly</span></th><td>연결한 채널의 이름과 사진을 보여 주고, 이 프로그램으로 올린 영상의 공개 상태를 확인합니다.</td></tr>
+      <tr><th scope="row">유튜브 계정 보기<br><span class="muted">youtube.readonly</span></th><td>연결한 채널의 이름과 사진을 보여 주고, 이 프로그램으로 올린 영상의 공개 상태와 채널의 재생목록을 확인합니다.</td></tr>
+      <tr><th scope="row">유튜브 계정 관리 (선택)<br><span class="muted">youtube</span></th><td>올린 영상을 사용자가 고른 재생목록에 넣습니다. 다른 용도로 쓰지 않습니다.</td></tr>
     </tbody></table></div>
   <p class="note second">이미 올린 영상을 고치거나 지우는 기능은 없습니다. 정보를 다루는 방법은 <a href="privacy.html">개인정보처리방침</a>에 있습니다.</p>
 </section>
 <section class="wrap" lang="en">
   <h2>About this app</h2>
-  <p class="second">플리공방 (Plli Studio) is a personal Windows tool for making music playlist videos and uploading them to the user's own YouTube channels. It uses <strong>youtube.upload</strong> to upload the videos and thumbnails the user chooses, and <strong>youtube.readonly</strong> to show the connected channel's name and picture and to check the status of videos uploaded with this app. See the <a href="privacy.html#en">privacy policy</a>.</p>
+  <p class="second">플리공방 (Plli Studio) is a personal Windows tool for making music playlist videos and uploading them to the user's own YouTube channels. It uses <strong>youtube.upload</strong> to upload the videos and thumbnails the user chooses, and <strong>youtube.readonly</strong> to show the connected channel's name and picture to list the channel's playlists, and to check the status of videos uploaded with this app. Only if the user asks for it, the app also requests <strong>youtube</strong>, used solely to add an uploaded video to the playlist the user chose. See the <a href="privacy.html#en">privacy policy</a>.</p>
 </section>
 </main>
 <footer><div class="wrap"><span>플리공방 (Plli Studio)</span><span><a href="privacy.html">개인정보처리방침</a> · <a href="https://github.com/paran-coder">문의: GitHub</a></span></div></footer>
